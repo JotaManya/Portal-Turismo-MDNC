@@ -17,6 +17,8 @@ pnpm dev
 # or
 bun dev
 ```
+#tercer y ultimo paso hacer el build
+npm run build
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
